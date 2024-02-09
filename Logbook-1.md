@@ -1,7 +1,4 @@
-Sure, here's the entire content in a single code block for easy copying and pasting into your GitHub README file:
 
-````markdown
-```
 # Logbook 1
 
 ## Exercise 1

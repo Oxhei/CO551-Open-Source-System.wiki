@@ -1,4 +1,7 @@
-```markdown
+Sure, here's the entire content in a single code block for easy copying and pasting into your GitHub README file:
+
+````markdown
+```
 # Logbook 1
 
 ## Exercise 1
@@ -9,11 +12,13 @@
 
 ### Exercise 1 | Screenshot
 
-*Screenshot goes here*
+![Exercise 1 Screenshot](path/to/screenshot1.png)
 
 ### Exercise 1 | Source Code
 
-*Source code goes here*
+```php
+// Source code for Exercise 1 goes here
+```
 
 ---
 
@@ -30,27 +35,33 @@
 
 ### Exercise 2 | Screenshot 1 "HTTP_USER_AGENT"
 
-*Screenshot goes here*
+![Exercise 2 Screenshot 1](path/to/screenshot2_1.png)
 
 ### Exercise 2 | Screenshot 2 "SERVER_NAME"
 
-*Screenshot goes here*
+![Exercise 2 Screenshot 2](path/to/screenshot2_2.png)
 
 ### Exercise 2 | Screenshot 3 "SERVER_PROTOCOL"
 
-*Screenshot goes here*
+![Exercise 2 Screenshot 3](path/to/screenshot2_3.png)
 
 ### Exercise 2 | Source Code "HTTP_USER_AGENT"
 
-*Source code goes here*
+```php
+// Source code for HTTP_USER_AGENT goes here
+```
 
 ### Exercise 2 | Source Code "SERVER_NAME"
 
-*Source code goes here*
+```php
+// Source code for SERVER_NAME goes here
+```
 
 ### Exercise 2 | Source Code "SERVER_PROTOCOL"
 
-*Source code goes here*
+```php
+// Source code for SERVER_PROTOCOL goes here
+```
 
 ---
 
@@ -62,11 +73,13 @@
 
 ### Exercise 3 | Screenshot
 
-*Screenshot goes here*
+![Exercise 3 Screenshot](path/to/screenshot3.png)
 
 ### Exercise 3 | Source Code
 
-*Source code goes here*
+```php
+// Source code for Exercise 3 goes here
+```
 
 ### Exercise 3 | Problem Encountered
 
@@ -84,11 +97,13 @@
 
 ### Exercise 4 | Screenshot
 
-*Screenshot goes here*
+![Exercise 4 Screenshot](path/to/screenshot4.png)
 
 ### Exercise 4 | Source Code
 
-*Source code goes here*
+```php
+// Source code for Exercise 4 goes here
+```
 
 **Note:** The last argument `"z"` in the `gmdate` function represents the day of the year.
 
@@ -102,11 +117,13 @@
 
 ### Exercise 5 | Screenshot
 
-*Screenshot goes here*
+![Exercise 5 Screenshot](path/to/screenshot5.png)
 
 ### Exercise 5 | Source Code
 
-*Source code goes here*
+```php
+// Source code for Exercise 5 goes here
+```
 
 ### Exercise 5 | Description
 
@@ -122,11 +139,13 @@ Demonstrates basic variable assignment and output in PHP. The script assigns a s
 
 ### Exercise 6 | Screenshot
 
-*Screenshot goes here*
+![Exercise 6 Screenshot](path/to/screenshot6.png)
 
 ### Exercise 6 | Source Code
 
-*Source code goes here*
+```php
+// Source code for Exercise 6 goes here
+```
 
 ### Exercise 6 | Description
 
@@ -142,15 +161,18 @@ Illustrates concatenating strings using the full stop character (`.`) in PHP.
 
 ### Exercise 7 | Screenshot
 
-*Screenshot goes here*
+![Exercise 7 Screenshot](path/to/screenshot7.png)
 
 ### Exercise 7 | Source Code
 
-*Source code goes here*
+```php
+// Source code for Exercise 7 goes here
+```
 
 ### Exercise 7 | Description
 
 The script calculates and displays both gross and net wages, demonstrating the use of arithmetic operators in PHP.
 ```
+````
 
-This format structures your logbook in a clear and organized way, suitable for GitHub's README file. Each exercise is given a heading, objective, task description, and sections for screenshots, source code, and additional notes or descriptions as required.
+You can now copy the entire block and paste it into your README file. The placeholders for images and source code can be replaced with actual links to images and PHP code as needed.
